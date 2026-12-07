@@ -9,6 +9,7 @@ export default defineConfig({
   fullyParallel: true,
 
   reporter: [
+    ['allure-playwright'],
     ['list'],
     ['html', {
       outputFolder: 'playwright-report',
@@ -19,7 +20,8 @@ export default defineConfig({
   use: {
     baseURL: process.env.BASE_URL,
     trace: 'retain-on-failure',
-    screenshot: 'only-on-failure'
+    screenshot: 'only-on-failure',
+    headless: true
   },
 
   projects: [
