@@ -48,6 +48,7 @@ test.describe('Swag Labs - Login', () => {
   }) => {
     await loginPage.login('', '');
 
+    
     await expect(loginPage.errorMessage)
       .toContainText('Username is required');
   });
